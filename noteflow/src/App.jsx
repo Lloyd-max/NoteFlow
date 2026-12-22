@@ -70,7 +70,7 @@ async function extractNoteWithGemini(rawText) {
     throw new Error('Missing VITE_GEMINI_API_KEY. Add it to your .env file and restart Vite.');
   }
 
-  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
+  const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`;
 
   const systemPrompt = `You are NoteFlow, a crisp, practical AI personal organizer.
 Your job is to take messy notes, meeting transcripts, or voice-note dumps and turn them into structured data.
