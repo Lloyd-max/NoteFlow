@@ -47,7 +47,7 @@ npm install
 
 3. Configure your Gemini API key
 
-Create a .env file inside the noteflow/ folder (never commit this file to Git):
+Create a .env file inside the noteflow/ folder:
 
 VITE_GEMINI_API_KEY=your_gemini_api_key_here
 
